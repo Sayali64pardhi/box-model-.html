@@ -1,0 +1,113 @@
+.box{
+
+    /* height: 200px; */
+    height: 60px;
+    width: 200px;
+    top: 70px;
+    border: 5px solid red;
+    position: relative;
+    animation-name: box-animation;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate-reverse; 
+    border-radius: 20px;
+    /* animation-direction: alternate-reverse; */
+    
+}
+
+/* @keyframes box-animation{
+    from{
+        left: 0px;
+         background-color: black;
+    }
+
+    to{
+        left: 1300px;
+       background-color: blue;
+    }
+} */
+
+@keyframes box-animation{
+    0%{
+        left: 0px;
+         background-color: black;
+         /* transform: rotate(0deg); */
+    }
+
+    30%{
+        background-color: red;
+
+    }
+
+    60%{
+        background-color: green;
+    }
+
+    100%{
+        left: 1300px;
+       background-color: blue;
+       /* transform: rotate(360deg); */
+    }
+}
+
+.box2{
+
+    height: 60px;
+    width: 200px;
+    top: 500px;
+    border: 5px solid red;
+    position: relative;
+    animation-name: box-animation;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate; 
+    border-radius: 20px;
+}
+
+.circle{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: black;
+    position: relative;
+    top:550px ;
+    left: 1260px;
+    animation-name:circle-animation ;
+    animation-duration: 40s;
+
+}
+
+@keyframes circle-animation {
+    0%{
+        /* top: 550px; */
+        left: 50px;
+        top: 650px;
+    }
+    6%{
+        top: 68px;
+        left:820px ;
+    }
+    12%{
+        top: 500px;
+        left: 1250px;
+    }
+    15%{
+        top: 400px;
+        left: 1470px;
+    }
+    20%{
+        top: 72px;
+        left: 1000;
+    }
+    27%{
+        top: 540px;
+        left: 300px;
+    }
+    30%{
+        top: 320px;
+        left: 0px;
+    }
+
+}

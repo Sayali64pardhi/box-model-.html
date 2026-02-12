@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="flexdirection.css">
+</head>
+<body>
+    <!-- <div class="box">
+    <img src="https://s7ap1.scene7.com/is/image/incredibleindia/mountains-dehradun-uttrakhand-city-1-hero?qlt=82&ts=1726647139543" alt="" height="200px">
+    <img src="data:image/jpeg;base64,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" alt="" height="200px">
+    <img src="https://plus.unsplash.com/premium_photo-1668091148044-056cd744e64a?q=80&w=2090&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" height="200px">
+    <img src="https://images.unsplash.com/photo-1623276311673-e5eb91921078?q=80&w=2072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" height="200px">
+    </div> -->
+  
+    <div class="A">
+        <div class="B">
+            <div class="B1"></div>
+            <div class="B2"></div>
+            <div class="B3"></div>
+            <div class="B4"></div>
+            <div class="B5"></div>
+            <div class="B6"></div>
+            <div class="B7"></div>
+        </div>
+        <div class="C">
+            <div class="C">
+                <div class="C"></div>
+                <div class="C2"></div>
+                <div class="C3"></div>
+                <div class="C4"></div>
+            </div>
+            <div class="D">
+                <div class="D1"></div>
+                <div class="D2"></div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

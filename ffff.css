@@ -1,0 +1,35 @@
+* h1{
+
+    color: blue;
+}
+/* by tag name */
+
+/* *by document */
+/* by class or iske liye . lagana hota */
+
+
+/* class */
+.title{
+    color: blueviolet;
+    background-color: aquamarine;
+    size: 10000;
+}
+#one{
+    color: darkgreen;
+    background-color: aqua;
+}
+#three{
+    color: rgb(218, 12, 12);
+}
+#one11{ 
+    color: rgb(19, 223, 90);
+    background-color: rgb(247, 218, 28);
+}
+#one12{
+    color: rgb(26, 7, 167);
+    background-color: rgb(204, 11, 126);
+}
+/* psedo */
+.insidetwo p{
+    color: rgb(46, 74, 4);
+}

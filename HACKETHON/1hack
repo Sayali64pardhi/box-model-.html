@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrepMate - Student Preparation App</title>
+  <link rel="stylesheet" href="1.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f077d6, #7b2ff7);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+      padding: 25px;
+      text-align: center;
+      border-bottom-left-radius: 25px;
+      border-bottom-right-radius: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      font-size: 15px;
+      color: #e2b2ec;
+    }
+
+    .container {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.05);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+      background: linear-gradient(135deg, #f3e7ff, #d0a6f7);
+    }
+
+    .icon {
+      font-size: 40px;
+      margin-bottom: 12px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .icon {
+      transform: rotate(15deg) scale(1.2);
+    }
+
+    .title {
+      font-size: 18px;
+      font-weight: bold;
+      color: #222;
+      margin-top: 8px;
+    }
+
+    .page {
+      display: none;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background: #2563eb;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #1e40af;
+    }
+  </style>
+
+  <script>
+    function openFeature(featureId, link = null) {
+      if (link) {
+        window.open(link, "_blank"); // open in new tab
+        return;
+      }
+      document.querySelector('.container').style.display = 'none';
+      document.querySelectorAll('.page').forEach(page => page.style.display = 'none');
+      document.getElementById(featureId).style.display = 'block';
+    }
+
+    function goBack() {
+      document.querySelector('.container').style.display = 'grid';
+      document.querySelectorAll('.page').forEach(page => page.style.display = 'none');
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>PrepMate</h1>
+    <p>Your Smart Study Companion</p>
+  </header>
+
+  <!-- Home Page -->
+  <div class="container">
+    <div class="card" onclick="openFeature(null, 'https://www.indiabix.com/logical-reasoning/questions-and-answers/')">
+      <span class="icon">📄</span>
+      <span class="title">Previous Year Papers</span>
+    </div>
+
+    <div class="card" onclick="openFeature(null,'https://www.cloudskillsboost.google/interview_warmup/category')">
+      <span class="icon">💬</span>
+      <span class="title">Interview Practice</span>
+    </div>
+
+    <div class="card" onclick="openFeature(null,'https://ptestudy.net/')">
+      <span class="icon">🎓</span>
+      <span class="title">Pre-Exam Preparation</span>
+    </div>
+
+    <div class="card" onclick="openFeature(null,'https://chatgpt.com/')">
+      <span class="icon">💡</span>
+      <span class="title">AI Doubt Solver</span>
+    </div>
+
+    <div class="card" onclick="openFeature(null,'https://lu.ma/7au0sb2v')">
+      <span class="icon">👥</span>
+      <span class="title">Discussion Forum</span>
+    </div>
+
+    <div class="card" onclick="openFeature(null,'http://127.0.0.1:5501/.vscode/feed.html')">
+      <span class="icon">📊</span>
+      <span class="title">Progress Tracker</span>
+    </div>
+  </div>
+
+  <!-- Example Pages -->
+  <div id="interview" class="page">
+    <h2>Interview Practice</h2>
+    <p>Practice common interview questions with AI-powered feedback.</p>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <div id="exam" class="page">
+    <h2>Pre-Exam Preparation</h2>
+    <p>Mock tests, study guides, and last-minute notes.</p>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <div id="ai" class="page">
+    <h2>AI Doubt Solver</h2>
+    <p>Ask your study-related doubts and get instant answers.</p>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <div id="forum" class="page">
+    <h2>Discussion Forum</h2>
+    <p>Collaborate and discuss with fellow students.</p>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <div id="progress" class="page">
+    <h2>Progress Tracker</h2>
+    <p>Track your learning journey and milestones.</p>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+  </div>
+  
+  <button onclick="askQuestion()">Ask Question</button>
+
+  <script>
+    function askQuestion() {
+      const question= "introduce yourself";
+      const speech = new SpeechSynthesisUtterance(question);
+      speech.lang = "en-US";
+      window.speechSynthesis.speak(speech);
+    }
+    </script>

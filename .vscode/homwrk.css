@@ -1,0 +1,15 @@
+.A{
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+}
+.B{
+     height: 90%;
+     width: 30%;
+    background-color: rgb(28, 225, 17);
+}
+.c{
+    height: 90%;
+     width: 60%;
+    background-color: rgb(28, 225, 17);
+}

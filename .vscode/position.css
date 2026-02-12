@@ -1,0 +1,134 @@
+.container{
+    height: 1900px;
+    display: flex;
+    width: 400px;
+}
+/* .box1{
+    background-color: aqua;
+}
+.box2{
+    background-color: rgb(27, 125, 216);
+    margin-left: 200px;
+}
+.box3{
+    background-color: rgb(235, 134, 11);
+}
+.box4{
+    background-color: rgb(182, 17, 97);
+}
+.box5{
+    background-color: rgb(21, 83, 208);
+}
+.box6{
+    background-color: rgb(172, 30, 182);
+}
+.box7{
+    background-color: rgb(106, 241, 22);
+    position: static;
+    top: 0px;
+}
+.box8{
+    background-color: rgb(202, 226, 17);
+}
+.box9{
+    background-color: rgb(206, 93, 12);
+}
+.h1{
+    position: relative;
+    left: 300px;
+    top: 0px;
+    z-index: 2;
+}
+.h2{
+    position: absolute;
+    top: 0px;
+    background-color: red;
+    z-index: 2;
+} */
+
+
+
+.box{
+    height: 500px;
+    width: 320px;
+    border: solid red;
+    
+    border-radius: 8px 8px 8px 8px ;
+}
+.box img{
+    width: 320px;
+    height: 310px;
+    border-radius: 8px 8px 0px 0px ;
+
+}
+.box h2{
+    /* it can overlap */
+    position: relative; 
+    top: 220px;
+    left: 20px;
+    color: white;
+}
+
+.box1{
+    height: 500px;
+    width: 320px;
+    border: solid red;
+    
+    border-radius: 8px 8px 8px 8px ;
+}
+.box1 img{
+    width: 320px;
+    height: 310px;
+    border-radius: 8px 8px 0px 0px ;
+
+}
+.box1 h2{
+    /* it can overlap */
+    position: absolute; 
+    /* top: 220px; */
+    left: 20px;
+    color: white;
+}
+
+.box2{
+    height: 500px;
+    width: 320px;
+    border: solid red;
+    
+    border-radius: 8px 8px 8px 8px ;
+}
+.box2 img{
+    width: 320px;
+    height: 310px;
+    border-radius: 8px 8px 0px 0px ;
+
+}
+.box2 h2{
+    /* it can overlap */
+    position: fixed; 
+    top: 220px;
+    left: 20px;
+    color: white;
+}
+
+
+.box3{
+    height: 500px;
+    width: 320px;
+    border: solid red;
+    
+    border-radius: 8px 8px 8px 8px ;
+}
+.box3 img{
+    width: 320px;
+    height: 310px;
+    border-radius: 8px 8px 0px 0px ;
+
+}
+.box3 h2{
+    /* it can overlap */
+    position: sticky; 
+    top: 220px;
+    left: 20px;
+    color: rgb(184, 48, 48);
+}

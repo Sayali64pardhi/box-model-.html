@@ -1,0 +1,93 @@
+
+
+ /*  TAG ELEMENT*/
+h1{
+    color: blue;
+}
+.one{
+    color: red;
+}
+
+/* ID */
+#two{
+    color: green;
+}
+#three{
+    color: brown;
+}
+
+/* CLASS  */
+.org{
+    color: orange;
+}
+.pink{
+    color: palevioletred;
+}
+
+ .insidetwo{
+    color: blue;
+ } 
+
+  p{
+    color: red;
+  }
+    #three p{
+             color: rgb(180, 215, 25);
+   } 
+   
+
+   /* pseudo */
+
+   
+   .insidetwo{
+    color: aqua;
+   }
+#three>p{
+             color: rgb(108, 220, 43);
+   }
+    .one{
+         color: blue;
+    }
+.one:hover{
+    color: red;
+    background-color: black;
+}
+span:hover{
+    color: blue;
+    background-color: palevioletred;
+}
+span{
+    color: rgb(182, 233, 41);
+}
+/* group */
+ h1,h2{
+    color: aqua;
+ }
+ 
+  .first{
+    color: red;
+  }
+  .first h1{
+    color: blue;
+  } 
+   /* descent */
+  div h1{
+    color: blueviolet;
+
+  }
+
+  /* child */
+  div>h1{
+    color: blueviolet;
+
+  }
+
+  /* sibling   genral
+   */
+   h1~p{
+    color: aquamarine;
+   }
+   /* adjecent */
+   h1+p{
+    color: chartreuse;
+   }

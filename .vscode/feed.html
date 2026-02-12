@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aptitude Feedback (Auto Compliment)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+
+    
+    input {
+      padding: 8px;
+      font-size: 16px;
+      width: 200px;
+    }
+    #feedback {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Aptitude Score Feedback</h2>
+  <label for="scoreInput">Enter your aptitude score (%): </label>
+  <input type="number" id="scoreInput" min="0" max="100" step="0.01" placeholder="e.g. 78">
+  
+  <p id="feedback"></p>
+
+  <script>
+    const input = document.getElementById('scoreInput');
+    const feedback = document.getElementById('feedback');
+
+    input.addEventListener('input', () => {
+      const score = parseFloat(input.value);
+      
+      if (isNaN(score)) {
+        feedback.textContent = '';
+        return;
+      }
+
+      if (score < 0 || score > 100) {
+        feedback.textContent = "Please enter a score between 0 and 100.";
+        return;
+      }
+
+      if (score >= 90) {
+        feedback.textContent = "🌟 Excellent! You have outstanding aptitude skills.";
+      } else if (score >= 75) {
+        feedback.textContent = "💪 Great job! You have strong aptitude abilities.";
+      } else if (score >= 60) {
+        feedback.textContent = "👍 Good effort! Keep sharpening your skills.";
+      } else if (score >= 40) {
+        feedback.textContent = "👌 Fair attempt. Practice will make you better!";
+      } else {
+        feedback.textContent = "💡 Don't lose heart! Keep practicing and you'll improve.";
+      }
+    });
+  </script>
+
+</body>
+</html>
